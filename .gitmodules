@@ -10,3 +10,6 @@
 [submodule "usb_device_manager"]
 	path = usb_device_manager
 	url = https://github.com/Wuyanyan648/usb_device_manager.git
+[submodule "gamepad_browse"]
+	path = gamepad_browse
+	url = https://github.com/Wuyanyan648/gamepad_browse.git
